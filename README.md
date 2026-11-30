@@ -55,9 +55,6 @@
 | **Top 10 Finalist** | **Talentbank Tech Hackathon 2026** | *Built Candid- a CareerOS that shapes the future of all APAC talents, with a Living Portfolio and an adaptive AI companion* |
 | **Top 10 Finalist** | **National AI Competition 2025** | *Built ViT Kuih Classification Model - a ML model using Vision Transformer to classify 8 types of Malaysian kuih images* |
 | **Top 25 Finalist** | **Qwen Brainrot Hackathon 2026** | *Built CookKawKaw - a swipe-left-right mini game that combines local cuisines to form the worst food combo roasted by Qwen AI* |
-| **Participant** | **CodeNection 2025** | *Built TutorTree - a prototype web application for connecting students, peers, and tutors for online tutoring sessions* |
-| **Participant** | **UMPSA x Huawei AppGallery Mobile App Competition 2025** | *Built BullyHelp - a mobile application for reporting bullying incidents with emergency alerts and anonymous forms in schools* |
-| **Participant** | **Gemini 3 Hackathon** | *Built Echo - an autonomous Discord moderation bot using Gemini 3's multimodal reasoning to monitor text and voice channels in real time* |
 
 > **My Hackathon Philosophy:**
 >
